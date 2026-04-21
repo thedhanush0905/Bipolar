@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 120" role="img" aria-label="Government of Tamil Nadu logo">
+  <rect width="220" height="120" rx="16" fill="#052e16"/>
+  <circle cx="52" cy="60" r="30" fill="#14532d" stroke="#86efac" stroke-width="4"/>
+  <polygon points="52,34 66,72 38,72" fill="#facc15"/>
+  <rect x="46" y="72" width="12" height="10" fill="#fef9c3"/>
+  <text x="92" y="54" fill="#f0fdf4" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Government of</text>
+  <text x="92" y="74" fill="#f0fdf4" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Tamil Nadu</text>
+</svg>

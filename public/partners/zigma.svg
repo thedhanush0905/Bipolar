@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 120" role="img" aria-label="Zigma logo">
+  <rect width="220" height="120" rx="16" fill="#111827"/>
+  <ellipse cx="50" cy="52" rx="20" ry="14" fill="#22c55e"/>
+  <path d="M34 62c18 4 26 12 26 24" fill="none" stroke="#84cc16" stroke-width="5" stroke-linecap="round"/>
+  <text x="86" y="70" fill="#e5e7eb" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">ZIGMA</text>
+</svg>

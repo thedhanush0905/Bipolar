@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 120" role="img" aria-label="UPSRTC logo">
+  <rect width="220" height="120" rx="16" fill="#1e1b4b"/>
+  <path d="M24 76c20-30 40-30 60 0" fill="none" stroke="#a78bfa" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="48" cy="76" r="6" fill="#c4b5fd"/>
+  <text x="92" y="68" fill="#f5f3ff" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="800">UPSRTC</text>
+</svg>

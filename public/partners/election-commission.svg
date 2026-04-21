@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 120" role="img" aria-label="Election Commission of India logo">
+  <rect width="220" height="120" rx="16" fill="#0f172a"/>
+  <rect x="24" y="30" width="56" height="60" rx="10" fill="#111827" stroke="#9ca3af"/>
+  <rect x="32" y="38" width="40" height="12" rx="4" fill="#f97316"/>
+  <rect x="32" y="54" width="40" height="12" rx="4" fill="#e5e7eb"/>
+  <rect x="32" y="70" width="40" height="12" rx="4" fill="#22c55e"/>
+  <text x="92" y="52" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">Election</text>
+  <text x="92" y="72" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">Commission</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 120" role="img" aria-label="Government of India logo">
+  <rect width="220" height="120" rx="16" fill="#0e0e10"/>
+  <circle cx="52" cy="60" r="28" fill="#f59e0b"/>
+  <circle cx="52" cy="60" r="16" fill="#1f2937"/>
+  <rect x="44" y="30" width="16" height="10" rx="3" fill="#fef3c7"/>
+  <text x="90" y="54" fill="#f3f4f6" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">Government</text>
+  <text x="90" y="76" fill="#f3f4f6" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">of India</text>
+</svg>
